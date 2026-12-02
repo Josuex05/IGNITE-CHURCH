@@ -788,3 +788,8 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 /* ===== TESTIMONIAL SPACING START ===== */
 .testimony-section .story-content h2 + p { margin-top: .8em; }
 /* ===== TESTIMONIAL SPACING END ===== */
+
+/* ===== FOOTER START ===== */
+.site-footer { padding: 26px 20px 30px; text-align: center; border-top: 1px solid rgba(var(--gold-rgb, 193,169,92), .25); margin-top: 24px; }
+.site-footer p { margin: 0; font-size: .85rem; letter-spacing: .06em; color: rgba(242,242,242,.7); }
+/* ===== FOOTER END ===== */

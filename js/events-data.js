@@ -36,7 +36,7 @@ window.IGNITE_EVENTS = [
     featured: true, image: 'images/IgniteHer.webp',
     link: 'https://ignite-church-445102.churchcenter.com/groups/unique/igniteher-women-s-group-chat' },
 
-  { id: '400m', title: "400M Men's Meeting",
+  { id: '400m', title: "IgniteMen Men's Meeting",
     start: '2026-01-07T19:00', repeat: 'weekly',
     featured: true, image: 'images/400M.webp',
     link: 'https://ignite-church-445102.churchcenter.com/registrations/events/2549312' }
