@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IGNITE CHURCH</title>
+    <title>Our Church | IGNITE CHURCH</title>
     <meta name="description" content="This is the home page of MySite.">
     <meta name="keywords" content="mysite, home, events, contact">
    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/our-church.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600&display=swap" rel="stylesheet">
 </head>
 <body>
             <!-- HEADER -->
@@ -35,33 +37,69 @@
             <a href="https://www.youtube.com/channel/UCFl2bnOp90kRWOCKWNEsYvA" target="_blank">LIVESTREAM</a>
             <a href="events.html">EVENTS</a>
             <a href="give.html">GIVE</a>
-            <a href="contact.html">CONTACT US</a>
+            <a href="contact.html">OUR CHURCH</a>
         </nav>
       
           <hr>
     </header>
-    <main>
-        <h2>Contact Us</h2>
-        <p>We're happy to hear from you! Feel free to use the form below to send us a message, or reach out to us via the following methods:</p>
-        <ul>
-            <li>Email: your_email@email.com</li>
-            <li>Phone number: (555) 555-5555</li>
-            <li>Social media: Follow us on <a href="https://www.facebook.com/mysite">Facebook</a> and <a href="https://www.twitter.com/mysite">Twitter</a></li>
-        </ul>
-        <form action="submit.php" method="post">
-            <label for="name">Your Name:</label>
-            <input type="text" id="name" name="name" required>
-            <br>
-            <label for="email">Your Email:</label>
-            <input type="email" id="email" name="email" required>
-            <br>
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
-            <br>
-            <button type="submit">Send Message</button>
-        </form>
-        <img src="images/ImageC.JPG" alt="Contact us page image">
+    <main class="oc">
+        <h1 class="oc-title">OUR CHURCH</h1>
+
+        <section class="oc-row r1">
+            <figure class="oc-img sq pop"><img src="images/our-church/church-1.jpg" alt="Worship at Ignite Church" loading="lazy"></figure>
+            <div class="oc-text">
+                <p class="type">Ignite Church is a contemporary Christian church overwhelmed by the gift of salvation we have found in Jesus. Through faith in the finished work of the cross, we believe you begin your relationship with the Father. We have a heart for authentic worship, fellowship, and a passion for the local church. We are on a mission to see God&rsquo;s kingdom established across the Earth, starting with the city of Newark. Our vision is to lead a generation to an encounter with God and His legacy.</p>
+            </div>
+        </section>
+
+        <section class="oc-row r2">
+            <div class="oc-text">
+                <h2 class="type">Come Worship With Us</h2>
+                <p class="type">Join us every Sunday at 10:30am for worship, the Word and community. Can&rsquo;t make it in person? Watch the livestream from anywhere.</p>
+            </div>
+            <figure class="oc-img rect pop"><img src="images/our-church/church-2.jpg" alt="Worship service at Ignite Church" loading="lazy"></figure>
+            <figure class="oc-img small pop"><img src="images/our-church/church-3.jpg" alt="Prayer at Ignite Church" loading="lazy"></figure>
+        </section>
+
+        <section class="oc-row r3">
+            <figure class="oc-img sq pop"><img src="images/our-church/church-4.jpg" alt="Community at Ignite Church" loading="lazy"></figure>
+            <div class="oc-text">
+                <h2 class="type">Find Your People</h2>
+                <p class="type">Matrix on Mondays, IgniteHer on Tuesdays and IgniteMen on Wednesdays &mdash; there is a place to grow in faith and friendship every week.</p>
+            </div>
+            <figure class="oc-img small pop"><img src="images/our-church/church-5.jpg" alt="Prayer at Ignite Church" loading="lazy"></figure>
+        </section>
+
+        <section class="oc-row r4">
+            <div class="oc-text">
+                <h2 class="type">Visit Us</h2>
+                <p class="type">Upper Level, 1100 McCarter Hwy, Newark, NJ 07102. We would love to meet you &mdash; stop by this Sunday.</p>
+                <p class="oc-links">
+                    <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=1100+McCarter+Hwy+Newark+NJ+07102">Get directions</a>
+                    <a target="_blank" rel="noopener" href="https://www.facebook.com/ignitec2015/">Facebook</a>
+                    <a target="_blank" rel="noopener" href="https://www.instagram.com/ignitechurchnj/">Instagram</a>
+                    <a target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCFl2bnOp90kRWOCKWNEsYvA">YouTube</a>
+                </p>
+            </div>
+            <figure class="oc-img rect pop"><img src="images/our-church/church-6.jpg" alt="Worship leader at Ignite Church" loading="lazy"></figure>
+            <figure class="oc-img small pop"><img src="images/our-church/church-7.jpg" alt="Ignite Church leader speaking" loading="lazy"></figure>
+        </section>
+    
+        <section class="oc-beliefs" aria-labelledby="bl-title">
+            <h2 id="bl-title" class="oc-title bl-title">WHAT WE BELIEVE</h2>
+            <p class="bl-lead">New to faith or new to Ignite? Here is who we are and what we teach, in plain words.</p>
+            <div class="bl-grid">
+            <article class="oc-text bl-card pop"><h3 class="type">The Bible</h3><p class="type">We are a Bible-driven church. Scripture is God&rsquo;s Word, and everything we believe and teach comes from it.</p><blockquote class="bl-verse"><p class="type">&ldquo;All Scripture is God-breathed and is useful for teaching, rebuking, correcting and training in righteousness.&rdquo;</p><cite>2 Timothy 3:16 (NIV)</cite></blockquote></article>
+            <article class="oc-text bl-card pop"><h3 class="type">One God, Three Persons</h3><p class="type">We believe in the Trinity: one God who exists as Father, Son and Holy Spirit.</p><blockquote class="bl-verse"><p class="type">&ldquo;Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.&rdquo;</p><cite>Matthew 28:19 (NIV)</cite></blockquote></article>
+            <article class="oc-text bl-card pop"><h3 class="type">Jesus Is God</h3><p class="type">We believe Jesus is God, fully one with the Father, and that He came to save us.</p><blockquote class="bl-verse"><p class="type">&ldquo;I and the Father are one.&rdquo;</p><cite>John 10:30 (NIV)</cite></blockquote></article>
+            <article class="oc-text bl-card pop"><h3 class="type">Salvation Is a Gift</h3><p class="type">We hold to the finished work of the cross. You cannot earn salvation; it is a gift from God, and in Christ there is no condemnation.</p><blockquote class="bl-verse"><p class="type">&ldquo;For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.&rdquo;</p><cite>Romans 6:23 (NIV)</cite></blockquote><blockquote class="bl-verse"><p class="type">&ldquo;Therefore, there is now no condemnation for those who are in Christ Jesus.&rdquo;</p><cite>Romans 8:1 (NIV)</cite></blockquote></article>
+            <article class="oc-text bl-card pop"><h3 class="type">Faith That Shows</h3><p class="type">James is not saying we earn salvation through good deeds. He is saying that genuine, living faith naturally shows itself in action. And even our best deeds mean nothing without love.</p><blockquote class="bl-verse"><p class="type">&ldquo;You see that a person is considered righteous by what they do and not by faith alone.&rdquo;</p><cite>James 2:24 (NIV)</cite></blockquote><blockquote class="bl-verse"><p class="type">&ldquo;If I give all I possess to the poor and give over my body to hardship that I may boast, but do not have love, I gain nothing.&rdquo;</p><cite>1 Corinthians 13:3 (NIV)</cite></blockquote></article>
+            <article class="oc-text bl-card pop"><h3 class="type">Following Jesus</h3><p class="type">To follow Jesus is to love Him, obey Him and put Him first, every day.</p><blockquote class="bl-verse"><p class="type">&ldquo;If you love me, keep my commands.&rdquo;</p><cite>John 14:15 (NIV)</cite></blockquote><blockquote class="bl-verse"><p class="type">&ldquo;Then he said to them all: &lsquo;Whoever wants to be my disciple must deny themselves and take up their cross daily and follow me.&rsquo;&rdquo;</p><cite>Luke 9:23 (NIV)</cite></blockquote></article>
+                <article class="oc-text bl-card bl-wide pop"><h3 class="type">Non-Denominational</h3><p class="type">Ignite Church is a non-denominational church. We are not tied to any one denomination. We are committed to Jesus and His Word, and everyone is welcome here.</p></article>
+            </div>
+        </section>
     </main>
+    <script src="js/our-church.js"></script>
 <footer class="site-footer"><p>&copy; 2020 by IGNITE CHURCH. All rights reserved.</p></footer>
 </body>
 </html>
