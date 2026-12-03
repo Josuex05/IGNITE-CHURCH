@@ -63,3 +63,11 @@
 .bl-wide { grid-column: 1 / -1; text-align: center; align-items: center; }
 .bl-wide p { max-width: 640px; }
 @media (max-width: 800px) { .bl-grid { grid-template-columns: minmax(0,1fr); } .bl-card { margin-bottom: 0 !important; } }
+
+/* KEEP SCROLLING BUBBLE */
+.scroll-bubble { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); z-index: 50; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(193,169,92,.6); background: rgba(10,10,10,.72); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--gold, #C1A95C); font: 600 .78rem/1 "DM Sans", system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .4s ease, transform .4s ease; box-shadow: 0 8px 24px rgba(0,0,0,.6), 0 0 18px rgba(193,169,92,.25); }
+.scroll-bubble.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
+.scroll-bubble svg { animation: sbbounce 1.4s ease-in-out infinite; }
+.scroll-bubble:hover { background: rgba(193,169,92,.18); }
+@keyframes sbbounce { 0%,100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .scroll-bubble svg { animation: none; } }

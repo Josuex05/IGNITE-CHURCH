@@ -38,3 +38,21 @@
     obs.observe(blk);
   });
 })();
+
+// "keep scrolling" bubble
+(function () {
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'scroll-bubble'; b.setAttribute('aria-label', 'Keep scrolling');
+  b.innerHTML = '<span>Keep scrolling</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.body.appendChild(b);
+  function upd() {
+    var left = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+    b.classList.toggle('show', left > 160);
+  }
+  b.addEventListener('click', function () {
+    window.scrollBy({ top: window.innerHeight * 0.8, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+  window.addEventListener('scroll', upd, { passive: true });
+  window.addEventListener('resize', upd);
+  setTimeout(upd, 400);
+})();
